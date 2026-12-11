@@ -2,7 +2,7 @@ import streamlit as st
 import dados
 import pandas as pd
 
-st.title("Sistema de Biblioteca Dra. Cláudia Miranda:woman_health_worker:", text_alignment='center')
+st.title("Biblioteca pessoal Dra. Cláudia Miranda:woman_health_worker:", text_alignment='center')
 
 
 ## colocando os campos de input
