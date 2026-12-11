@@ -14,6 +14,7 @@ def conecta_bd():
             nome TEXT,
             autor TEXT,
             ano INTEGER,
+            edicao INTEGER,
             editora TEXT
         )
     """
@@ -22,14 +23,14 @@ def conecta_bd():
 
 # 2- Inserir Dados
 ## aqui é uma funcao de inserir os dados, os dados enter parentesis sao a quantidade de variaveis que teré 
-def insere_dados(nome, autor, ano, editora):
+def insere_dados(nome, autor, ano, edicao, editora):
     conexao = conecta_bd()
     cursor = conexao.cursor()
     cursor.execute( 
     """
-        INSERT INTO biblioteca(nome, autor, ano, editora)
-        VALUES (?, ?, ?, ?)
-    """, (nome, autor, ano, editora)
+        INSERT INTO biblioteca(nome, autor, ano, edicao, editora)
+        VALUES (?, ?, ?, ?, ?)
+    """, (nome, autor, ano, edicao, editora)
     )
     conexao.commit()
     conexao.close()
